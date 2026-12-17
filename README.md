@@ -1,5 +1,7 @@
 # Pine's Material Library
 
+[下载 Windows x64 安装包](https://github.com/PINE-LALA/pine-material-library/releases/latest)
+
 ![Pine's Material Library 作品封面](cover.png)
 
 Pine 是一款用 AI 协作设计和开发的 Windows 本地素材管理应用。把散落在不同文件夹里的素材集中整理，找到之后就能拖进设计软件。
